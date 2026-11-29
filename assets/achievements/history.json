@@ -4,6 +4,35 @@
   "timezone": "EAT (UTC+3)",
   "badges": [
     {
+      "slug": "pair-extraordinaire",
+      "name": "Pair Extraordinaire",
+      "badge_image_url": "https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png",
+      "badge_image": "assets/achievements/pair-extraordinaire.png",
+      "history": [
+        {
+          "tier": "Base",
+          "at": "2026-10-03T14:18:19Z",
+          "date_basis": "github_unlock",
+          "milestone": "1 coauthored merged PR",
+          "source": "https://github.com/technorant/MarineAssistant/pull/5"
+        },
+        {
+          "tier": "Bronze",
+          "at": "2026-11-06T09:23:57Z",
+          "date_basis": "milestone_activity",
+          "milestone": "10 coauthored merged PRs",
+          "source": "https://github.com/Antech-greyhat/VulnHub/pull/4"
+        },
+        {
+          "tier": "Silver",
+          "at": "2026-11-22T10:18:57Z",
+          "date_basis": "milestone_activity",
+          "milestone": "24 coauthored merged PRs",
+          "source": "https://github.com/Antech-greyhat/Learn.py/pull/107"
+        }
+      ]
+    },
+    {
       "slug": "galaxy-brain",
       "name": "Galaxy Brain",
       "badge_image_url": "https://github.githubassets.com/assets/galaxy-brain-gold-9c2c03fd1acf.png",
@@ -36,28 +65,6 @@
           "date_basis": "milestone_activity",
           "milestone": "32 accepted answers",
           "source": "https://github.com/Antech-greyhat/Learn.py/discussions/88#discussioncomment-19709369"
-        }
-      ]
-    },
-    {
-      "slug": "pair-extraordinaire",
-      "name": "Pair Extraordinaire",
-      "badge_image_url": "https://github.githubassets.com/assets/pair-extraordinaire-bronze-797214f41e7e.png",
-      "badge_image": "assets/achievements/pair-extraordinaire.png",
-      "history": [
-        {
-          "tier": "Base",
-          "at": "2026-10-03T14:18:19Z",
-          "date_basis": "github_unlock",
-          "milestone": "1 coauthored merged PR",
-          "source": "https://github.com/technorant/MarineAssistant/pull/5"
-        },
-        {
-          "tier": "Bronze",
-          "at": "2026-11-06T09:23:57Z",
-          "date_basis": "milestone_activity",
-          "milestone": "10 coauthored merged PRs",
-          "source": "https://github.com/Antech-greyhat/VulnHub/pull/4"
         }
       ]
     },
