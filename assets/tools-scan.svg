@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 354" width="900" height="354" role="img" aria-labelledby="title description">
+<title id="title">Ethical hacking and pentesting tools scan</title>
+<desc id="description">The toolkit includes Nmap, Wireshark, Burp Suite, OWASP ZAP, Gobuster, Metasploit, Linux and Hydra.</desc>
+<style>
+text{font-family:Consolas,"DejaVu Sans Mono","Liberation Mono","Courier New",monospace;font-weight:700;font-size:21px;fill:#b6ffcb}
+.status,.heading{fill:#00ff41}.status{font-size:18px}.entry{animation:reveal 1s step-end both}
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.entry{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="352" rx="6" fill="#000" stroke="#00ff41"/>
+<text class="status" x="24" y="35">[+] Scanning the pentesting toolkit...</text>
+<text class="heading" x="24" y="73">TOOL</text>
+<text class="heading" x="235" y="73">PURPOSE</text>
+<g class="entry" style="animation-duration:500ms">
+  <text x="24" y="104">Nmap</text>
+  <text x="235" y="104">Network discovery and service inventory</text>
+</g>
+<g class="entry" style="animation-duration:760ms">
+  <text x="24" y="132">Wireshark</text>
+  <text x="235" y="132">Packet capture and protocol analysis</text>
+</g>
+<g class="entry" style="animation-duration:1020ms">
+  <text x="24" y="160">Burp Suite</text>
+  <text x="235" y="160">Web application security testing</text>
+</g>
+<g class="entry" style="animation-duration:1280ms">
+  <text x="24" y="188">OWASP ZAP</text>
+  <text x="235" y="188">Web application security scanning</text>
+</g>
+<g class="entry" style="animation-duration:1540ms">
+  <text x="24" y="216">Gobuster</text>
+  <text x="235" y="216">Web content and DNS discovery</text>
+</g>
+<g class="entry" style="animation-duration:1800ms">
+  <text x="24" y="244">Metasploit</text>
+  <text x="235" y="244">Penetration testing framework</text>
+</g>
+<g class="entry" style="animation-duration:2060ms">
+  <text x="24" y="272">Linux</text>
+  <text x="235" y="272">Operating system and shell environment</text>
+</g>
+<g class="entry" style="animation-duration:2320ms">
+  <text x="24" y="300">Hydra</text>
+  <text x="235" y="300">Authentication and password auditing</text>
+</g>
+<text class="status entry" x="24" y="334" style="animation-duration:2580ms">[+] Scan complete. 8 entries found.</text>
+</svg>

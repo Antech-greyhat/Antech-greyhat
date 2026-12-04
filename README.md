@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Antech-greyhat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1400&color=00FF41&background=000000&center=false&vCenter=true&width=700&height=50&lines=root%40antech%3A~%23+.%2Fwelcome.sh;%5B%2B%5D+Access+granted.+Welcome!;%5B%2B%5D+user%3A+Antony+Mwendwa;%5B%2B%5D+location%3A+Kenya%2C+Machakos+County;%5B%2B%5D+role%3A+IT+Student;%5B%2B%5D+path%3A+Self-Taught+Python+Developer;%5B%2B%5D+mindset%3A+Security-Driven+%26+Cloud-Native;%5B%2B%5D+scripting%3A+Python+%26+Automation;%5B%2B%5D+focus%3A+Cybersecurity+%26+Ethical+Hacking;%5B%2B%5D+focus%3A+Penetration+Testing;%5B%2B%5D+focus%3A+Cloud+%26+DevSecOps;%5B%2B%5D+building%3A+Cybersecurity+Tools+%26+Platforms;%5B%2B%5D+building%3A+Tech+That+Guards+Mental+Wellness" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1400&color=00FF41&background=000000&center=false&vCenter=true&width=700&height=50&lines=root%40antech%3A~%23+.%2Fwelcome.sh;%5B%2B%5D+Access+granted.+Welcome!;%5B%2B%5D+user%3A+Antony+Mwendwa;%5B%2B%5D+location%3A+Kenya%2C+Machakos+County;%5B%2B%5D+role%3A+IT+Student;%5B%2B%5D+path%3A+Self-Taught+Python+Developer;%5B%2B%5D+mindset%3A+Security-Driven+%26+Cloud-Native;%5B%2B%5D+scripting%3A+Python+%26+Automation;%5B%2B%5D+focus%3A+Cybersecurity+%26+Ethical+Hacking;%5B%2B%5D+focus%3A+Penetration+Testing;%5B%2B%5D+focus%3A+Cloud+%26+DevSecOps;%5B%2B%5D+building%3A+Cybersecurity+Tools+%26+Platforms;%5B%2B%5D+building%3A+Tools+for+Ethical+Hacking+%26+Penetration+Testing" alt="Typing SVG" />
   </a>
 </p>
 
@@ -25,6 +25,18 @@
 <h2><img src="./assets/sections/skills.svg" alt="Skills"/></h2>
 
 <img src="./assets/skills-scan.svg" width="100%" alt="Skills: Linux, web, security, penetration testing, Python, cloud and ethical hacking, styled as a port scan"/>
+
+</div>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
+
+<div align="center">
+
+<h2><img src="./assets/sections/tools.svg" alt="Ethical Hacking and Pentesting Tools"/></h2>
+
+<img src="./assets/tools-scan.svg" width="100%" alt="Tools scan showing Nmap, Wireshark, Burp Suite, OWASP ZAP, Gobuster, Metasploit, Linux and Hydra"/>
 
 </div>
 
@@ -132,6 +144,10 @@
 <div align="center">
 
 <h2><img src="./assets/sections/activity.svg" alt="GitHub Activity"/></h2>
+
+<img src="./assets/contribution-graph.svg" width="100%" alt="Line graph of Antech-greyhat’s daily GitHub contributions over 31 days"/>
+
+<br/><br/>
 
 <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%"/>
 
