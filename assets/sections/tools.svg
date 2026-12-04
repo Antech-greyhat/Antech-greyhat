@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 46" width="426" height="46" role="img" aria-label="Ethical hacking and pentesting tools">
+<title>Ethical hacking and pentesting tools</title>
+<style>
+.cursor{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+</style>
+<rect x="1" y="1" width="424" height="44" rx="6" fill="#000" stroke="#00ff41"/>
+<text x="20" y="30" font-family="Consolas, DejaVu Sans Mono, Liberation Mono, Courier New, monospace" font-weight="700" font-size="20" fill="#00ff41">root@antech:~# <tspan fill="#d8ffe4">./scan --tools</tspan></text>
+<rect class="cursor" x="377" y="13" width="11" height="21" fill="#00ff41"/>
+</svg>

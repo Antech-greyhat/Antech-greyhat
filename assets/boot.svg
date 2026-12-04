@@ -6,11 +6,11 @@
 <rect x="1" y="1" width="898" height="285" rx="6" fill="#000" stroke="#00ff41"/>
 <g class="a" style="animation-duration:200ms"><text x="24" y="44">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="44">Mounting /dev/antech</text></g>
 <g class="a" style="animation-duration:580ms"><text x="24" y="69">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="69">Loading kernel: greyhat</text></g>
-<g class="a" style="animation-duration:960ms"><text x="24" y="94">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="94">loading skills...</text></g>
+<g class="a" style="animation-duration:960ms"><text x="24" y="94">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="94">Loading cybersecurity toolkit...</text></g>
 <g class="a" style="animation-duration:1340ms"><text x="24" y="119">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="119">Starting python-automation.service</text></g>
 <g class="a" style="animation-duration:1720ms"><text x="24" y="144">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="144">Starting security-scanner.service</text></g>
 <g class="a" style="animation-duration:2100ms"><text x="24" y="169">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="169">Connecting to cloud</text></g>
-<g class="a" style="animation-duration:2480ms"><text x="24" y="194">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="194">Starting mental-wellness.service</text></g>
+<g class="a" style="animation-duration:2480ms"><text x="24" y="194">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="194">Starting ethical-hacking-lab.service</text></g>
 <g class="a" style="animation-duration:2860ms"><text x="24" y="219">[ <tspan class="ok">OK</tspan> ]</text><text x="104" y="219">Reached target: Profile</text></g>
 <g class="a" style="animation-duration:3240ms"><text class="p" x="24" y="244" textLength="194.4">antech login: <tspan fill="#d8ffe4">root</tspan></text><rect class="c" x="224" y="229" width="11" height="19"/></g>
 <g class="a" filter="url(#g)" style="animation-duration:3440ms">
