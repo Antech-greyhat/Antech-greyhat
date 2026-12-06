@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 338" width="1000" height="338" role="img" aria-labelledby="title description">
 <title id="title">Antech-greyhat’s Contribution Graph</title>
-<desc id="description">1,449 GitHub contributions over 31 days, Nov 5 – Dec 5, 2026. The highest daily count was 129.</desc>
+<desc id="description">1,440 GitHub contributions over 31 days, Nov 6 – Dec 6, 2026. The highest daily count was 129.</desc>
 <style>
 text{fill:#ffe300;font-family:system-ui,sans-serif;font-size:13px;font-weight:600;text-anchor:middle}
 .title{font-size:19px}
@@ -17,70 +17,70 @@ text{fill:#ffe300;font-family:system-ui,sans-serif;font-size:13px;font-weight:60
 <text class="axis-y" x="53" y="112.57" dominant-baseline="middle">100</text>
 <text class="axis-y" x="53" y="80.29" dominant-baseline="middle">120</text>
 <text class="axis-y" x="53" y="48.00" dominant-baseline="middle">140</text>
-<text x="62.00" y="294">5</text>
-<text x="91.87" y="294">6</text>
-<text x="121.73" y="294">7</text>
-<text x="151.60" y="294">8</text>
-<text x="181.47" y="294">9</text>
-<text x="211.33" y="294">10</text>
-<text x="241.20" y="294">11</text>
-<text x="271.07" y="294">12</text>
-<text x="300.93" y="294">13</text>
-<text x="330.80" y="294">14</text>
-<text x="360.67" y="294">15</text>
-<text x="390.53" y="294">16</text>
-<text x="420.40" y="294">17</text>
-<text x="450.27" y="294">18</text>
-<text x="480.13" y="294">19</text>
-<text x="510.00" y="294">20</text>
-<text x="539.87" y="294">21</text>
-<text x="569.73" y="294">22</text>
-<text x="599.60" y="294">23</text>
-<text x="629.47" y="294">24</text>
-<text x="659.33" y="294">25</text>
-<text x="689.20" y="294">26</text>
-<text x="719.07" y="294">27</text>
-<text x="748.93" y="294">28</text>
-<text x="778.80" y="294">29</text>
-<text x="808.67" y="294">30</text>
-<text x="838.53" y="294">1</text>
-<text x="868.40" y="294">2</text>
-<text x="898.27" y="294">3</text>
-<text x="928.13" y="294">4</text>
-<text x="958.00" y="294">5</text>
-<text x="510" y="319">Days · Nov 5 – Dec 5, 2026</text>
-<path d="M62.00 209.43 C71.96 209.43 81.91 183.60 91.87 183.60 C101.82 183.60 111.78 207.81 121.73 207.81 C131.69 207.81 141.64 238.49 151.60 238.49 C161.56 238.49 171.51 211.04 181.47 211.04 C191.42 211.04 201.38 181.99 211.33 181.99 C221.29 181.99 231.24 227.19 241.20 227.19 C251.16 227.19 261.11 241.71 271.07 241.71 C281.02 241.71 290.98 241.71 300.93 241.71 C310.89 241.71 320.84 238.49 330.80 238.49 C340.76 238.49 350.71 236.87 360.67 236.87 C370.62 236.87 380.58 217.50 390.53 217.50 C400.49 217.50 410.44 144.86 420.40 144.86 C430.36 144.86 440.31 191.67 450.27 191.67 C460.22 191.67 470.18 228.80 480.13 228.80 C490.09 228.80 500.04 228.80 510.00 228.80 C519.96 228.80 529.91 130.33 539.87 130.33 C549.82 130.33 559.78 196.51 569.73 196.51 C579.69 196.51 589.64 110.96 599.60 110.96 C609.56 110.96 619.51 232.03 629.47 232.03 C639.42 232.03 649.38 199.74 659.33 199.74 C669.29 199.74 679.24 235.26 689.20 235.26 C699.16 235.26 709.11 196.51 719.07 196.51 C729.02 196.51 738.98 230.41 748.93 230.41 C758.89 230.41 768.84 215.89 778.80 215.89 C788.76 215.89 798.71 65.76 808.67 65.76 C818.62 65.76 828.58 119.03 838.53 119.03 C848.49 119.03 858.44 138.40 868.40 138.40 C878.36 138.40 888.31 172.30 898.27 172.30 C908.22 172.30 918.18 215.89 928.13 215.89 C938.09 215.89 948.04 265.93 958.00 265.93" fill="none" stroke="#ffe300" stroke-width="3.5" stroke-linecap="round"/>
+<text x="62.00" y="294">6</text>
+<text x="91.87" y="294">7</text>
+<text x="121.73" y="294">8</text>
+<text x="151.60" y="294">9</text>
+<text x="181.47" y="294">10</text>
+<text x="211.33" y="294">11</text>
+<text x="241.20" y="294">12</text>
+<text x="271.07" y="294">13</text>
+<text x="300.93" y="294">14</text>
+<text x="330.80" y="294">15</text>
+<text x="360.67" y="294">16</text>
+<text x="390.53" y="294">17</text>
+<text x="420.40" y="294">18</text>
+<text x="450.27" y="294">19</text>
+<text x="480.13" y="294">20</text>
+<text x="510.00" y="294">21</text>
+<text x="539.87" y="294">22</text>
+<text x="569.73" y="294">23</text>
+<text x="599.60" y="294">24</text>
+<text x="629.47" y="294">25</text>
+<text x="659.33" y="294">26</text>
+<text x="689.20" y="294">27</text>
+<text x="719.07" y="294">28</text>
+<text x="748.93" y="294">29</text>
+<text x="778.80" y="294">30</text>
+<text x="808.67" y="294">1</text>
+<text x="838.53" y="294">2</text>
+<text x="868.40" y="294">3</text>
+<text x="898.27" y="294">4</text>
+<text x="928.13" y="294">5</text>
+<text x="958.00" y="294">6</text>
+<text x="510" y="319">Days · Nov 6 – Dec 6, 2026</text>
+<path d="M62.00 183.60 C71.96 183.60 81.91 207.81 91.87 207.81 C101.82 207.81 111.78 238.49 121.73 238.49 C131.69 238.49 141.64 211.04 151.60 211.04 C161.56 211.04 171.51 181.99 181.47 181.99 C191.42 181.99 201.38 227.19 211.33 227.19 C221.29 227.19 231.24 241.71 241.20 241.71 C251.16 241.71 261.11 241.71 271.07 241.71 C281.02 241.71 290.98 238.49 300.93 238.49 C310.89 238.49 320.84 236.87 330.80 236.87 C340.76 236.87 350.71 217.50 360.67 217.50 C370.62 217.50 380.58 144.86 390.53 144.86 C400.49 144.86 410.44 191.67 420.40 191.67 C430.36 191.67 440.31 228.80 450.27 228.80 C460.22 228.80 470.18 228.80 480.13 228.80 C490.09 228.80 500.04 130.33 510.00 130.33 C519.96 130.33 529.91 196.51 539.87 196.51 C549.82 196.51 559.78 110.96 569.73 110.96 C579.69 110.96 589.64 232.03 599.60 232.03 C609.56 232.03 619.51 199.74 629.47 199.74 C639.42 199.74 649.38 235.26 659.33 235.26 C669.29 235.26 679.24 196.51 689.20 196.51 C699.16 196.51 709.11 230.41 719.07 230.41 C729.02 230.41 738.98 215.89 748.93 215.89 C758.89 215.89 768.84 65.76 778.80 65.76 C788.76 65.76 798.71 119.03 808.67 119.03 C818.62 119.03 828.58 138.40 838.53 138.40 C848.49 138.40 858.44 172.30 868.40 172.30 C878.36 172.30 888.31 212.66 898.27 212.66 C908.22 212.66 918.18 228.80 928.13 228.80 C938.09 228.80 948.04 264.31 958.00 264.31" fill="none" stroke="#ffe300" stroke-width="3.5" stroke-linecap="round"/>
 <g fill="#ed1743">
-<circle cx="62.00" cy="209.43" r="4"><title>2026-11-05 · 40 contributions</title></circle>
-<circle cx="91.87" cy="183.60" r="4"><title>2026-11-06 · 56 contributions</title></circle>
-<circle cx="121.73" cy="207.81" r="4"><title>2026-11-07 · 41 contributions</title></circle>
-<circle cx="151.60" cy="238.49" r="4"><title>2026-11-08 · 22 contributions</title></circle>
-<circle cx="181.47" cy="211.04" r="4"><title>2026-11-09 · 39 contributions</title></circle>
-<circle cx="211.33" cy="181.99" r="4"><title>2026-11-10 · 57 contributions</title></circle>
-<circle cx="241.20" cy="227.19" r="4"><title>2026-11-11 · 29 contributions</title></circle>
-<circle cx="271.07" cy="241.71" r="4"><title>2026-11-12 · 20 contributions</title></circle>
-<circle cx="300.93" cy="241.71" r="4"><title>2026-11-13 · 20 contributions</title></circle>
-<circle cx="330.80" cy="238.49" r="4"><title>2026-11-14 · 22 contributions</title></circle>
-<circle cx="360.67" cy="236.87" r="4"><title>2026-11-15 · 23 contributions</title></circle>
-<circle cx="390.53" cy="217.50" r="4"><title>2026-11-16 · 35 contributions</title></circle>
-<circle cx="420.40" cy="144.86" r="4"><title>2026-11-17 · 80 contributions</title></circle>
-<circle cx="450.27" cy="191.67" r="4"><title>2026-11-18 · 51 contributions</title></circle>
-<circle cx="480.13" cy="228.80" r="4"><title>2026-11-19 · 28 contributions</title></circle>
-<circle cx="510.00" cy="228.80" r="4"><title>2026-11-20 · 28 contributions</title></circle>
-<circle cx="539.87" cy="130.33" r="4"><title>2026-11-21 · 89 contributions</title></circle>
-<circle cx="569.73" cy="196.51" r="4"><title>2026-11-22 · 48 contributions</title></circle>
-<circle cx="599.60" cy="110.96" r="4"><title>2026-11-23 · 101 contributions</title></circle>
-<circle cx="629.47" cy="232.03" r="4"><title>2026-11-24 · 26 contributions</title></circle>
-<circle cx="659.33" cy="199.74" r="4"><title>2026-11-25 · 46 contributions</title></circle>
-<circle cx="689.20" cy="235.26" r="4"><title>2026-11-26 · 24 contributions</title></circle>
-<circle cx="719.07" cy="196.51" r="4"><title>2026-11-27 · 48 contributions</title></circle>
-<circle cx="748.93" cy="230.41" r="4"><title>2026-11-28 · 27 contributions</title></circle>
-<circle cx="778.80" cy="215.89" r="4"><title>2026-11-29 · 36 contributions</title></circle>
-<circle cx="808.67" cy="65.76" r="4"><title>2026-11-30 · 129 contributions</title></circle>
-<circle cx="838.53" cy="119.03" r="4"><title>2026-12-01 · 96 contributions</title></circle>
-<circle cx="868.40" cy="138.40" r="4"><title>2026-12-02 · 84 contributions</title></circle>
-<circle cx="898.27" cy="172.30" r="4"><title>2026-12-03 · 63 contributions</title></circle>
-<circle cx="928.13" cy="215.89" r="4"><title>2026-12-04 · 36 contributions</title></circle>
-<circle cx="958.00" cy="265.93" r="4"><title>2026-12-05 · 5 contributions</title></circle>
+<circle cx="62.00" cy="183.60" r="4"><title>2026-11-06 · 56 contributions</title></circle>
+<circle cx="91.87" cy="207.81" r="4"><title>2026-11-07 · 41 contributions</title></circle>
+<circle cx="121.73" cy="238.49" r="4"><title>2026-11-08 · 22 contributions</title></circle>
+<circle cx="151.60" cy="211.04" r="4"><title>2026-11-09 · 39 contributions</title></circle>
+<circle cx="181.47" cy="181.99" r="4"><title>2026-11-10 · 57 contributions</title></circle>
+<circle cx="211.33" cy="227.19" r="4"><title>2026-11-11 · 29 contributions</title></circle>
+<circle cx="241.20" cy="241.71" r="4"><title>2026-11-12 · 20 contributions</title></circle>
+<circle cx="271.07" cy="241.71" r="4"><title>2026-11-13 · 20 contributions</title></circle>
+<circle cx="300.93" cy="238.49" r="4"><title>2026-11-14 · 22 contributions</title></circle>
+<circle cx="330.80" cy="236.87" r="4"><title>2026-11-15 · 23 contributions</title></circle>
+<circle cx="360.67" cy="217.50" r="4"><title>2026-11-16 · 35 contributions</title></circle>
+<circle cx="390.53" cy="144.86" r="4"><title>2026-11-17 · 80 contributions</title></circle>
+<circle cx="420.40" cy="191.67" r="4"><title>2026-11-18 · 51 contributions</title></circle>
+<circle cx="450.27" cy="228.80" r="4"><title>2026-11-19 · 28 contributions</title></circle>
+<circle cx="480.13" cy="228.80" r="4"><title>2026-11-20 · 28 contributions</title></circle>
+<circle cx="510.00" cy="130.33" r="4"><title>2026-11-21 · 89 contributions</title></circle>
+<circle cx="539.87" cy="196.51" r="4"><title>2026-11-22 · 48 contributions</title></circle>
+<circle cx="569.73" cy="110.96" r="4"><title>2026-11-23 · 101 contributions</title></circle>
+<circle cx="599.60" cy="232.03" r="4"><title>2026-11-24 · 26 contributions</title></circle>
+<circle cx="629.47" cy="199.74" r="4"><title>2026-11-25 · 46 contributions</title></circle>
+<circle cx="659.33" cy="235.26" r="4"><title>2026-11-26 · 24 contributions</title></circle>
+<circle cx="689.20" cy="196.51" r="4"><title>2026-11-27 · 48 contributions</title></circle>
+<circle cx="719.07" cy="230.41" r="4"><title>2026-11-28 · 27 contributions</title></circle>
+<circle cx="748.93" cy="215.89" r="4"><title>2026-11-29 · 36 contributions</title></circle>
+<circle cx="778.80" cy="65.76" r="4"><title>2026-11-30 · 129 contributions</title></circle>
+<circle cx="808.67" cy="119.03" r="4"><title>2026-12-01 · 96 contributions</title></circle>
+<circle cx="838.53" cy="138.40" r="4"><title>2026-12-02 · 84 contributions</title></circle>
+<circle cx="868.40" cy="172.30" r="4"><title>2026-12-03 · 63 contributions</title></circle>
+<circle cx="898.27" cy="212.66" r="4"><title>2026-12-04 · 38 contributions</title></circle>
+<circle cx="928.13" cy="228.80" r="4"><title>2026-12-05 · 28 contributions</title></circle>
+<circle cx="958.00" cy="264.31" r="4"><title>2026-12-06 · 6 contributions</title></circle>
 </g>
 </svg>
